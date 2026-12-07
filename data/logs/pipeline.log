@@ -1,0 +1,400 @@
+2025-03-14 08:00:03 [INFO] wrote output for sample_12
+2025-03-14 08:01:05 [INFO] wrote output for sample_12
+2025-03-14 08:01:49 [INFO] finished step count
+2025-03-14 08:02:55 [INFO] loaded config
+2025-03-14 08:03:39 [INFO] loaded config
+2025-03-14 08:05:02 [WARN] disk usage above 80%
+2025-03-14 08:05:36 [ERROR] failed to open sample_06.fastq.gz
+2025-03-14 08:05:50 [INFO] started step count
+2025-03-14 08:07:10 [INFO] finished step count
+2025-03-14 08:08:27 [INFO] finished step count
+2025-03-14 08:09:11 [WARN] disk usage above 80%
+2025-03-14 08:09:25 [INFO] wrote output for sample_01
+2025-03-14 08:10:02 [INFO] loaded config
+2025-03-14 08:10:10 [WARN] disk usage above 80%
+2025-03-14 08:10:11 [INFO] loaded config
+2025-03-14 08:11:13 [WARN] low read count in sample_04
+2025-03-14 08:11:45 [DEBUG] using 3 threads
+2025-03-14 08:12:38 [INFO] finished step trim
+2025-03-14 08:13:41 [INFO] started step qc
+2025-03-14 08:14:15 [INFO] started step align
+2025-03-14 08:15:10 [WARN] disk usage above 80%
+2025-03-14 08:16:22 [INFO] finished step align
+2025-03-14 08:17:11 [INFO] loaded config
+2025-03-14 08:17:28 [WARN] retrying download (attempt 4)
+2025-03-14 08:18:17 [WARN] low read count in sample_03
+2025-03-14 08:18:54 [INFO] loaded config
+2025-03-14 08:20:13 [INFO] wrote output for sample_05
+2025-03-14 08:21:20 [WARN] retrying download (attempt 8)
+2025-03-14 08:22:26 [WARN] disk usage above 80%
+2025-03-14 08:23:32 [INFO] loaded config
+2025-03-14 08:24:15 [INFO] loaded config
+2025-03-14 08:25:29 [INFO] started step trim
+2025-03-14 08:26:49 [WARN] disk usage above 80%
+2025-03-14 08:26:54 [WARN] low read count in sample_12
+2025-03-14 08:27:03 [INFO] wrote output for sample_01
+2025-03-14 08:27:09 [INFO] finished step count
+2025-03-14 08:27:53 [INFO] finished step trim
+2025-03-14 08:27:59 [DEBUG] cache hit for sample_08
+2025-03-14 08:29:21 [DEBUG] using 4 threads
+2025-03-14 08:30:05 [INFO] wrote output for sample_07
+2025-03-14 08:31:34 [INFO] started step align
+2025-03-14 08:31:42 [WARN] retrying download (attempt 4)
+2025-03-14 08:32:12 [WARN] disk usage above 80%
+2025-03-14 08:33:37 [INFO] loaded config
+2025-03-14 08:33:47 [INFO] started step count
+2025-03-14 08:34:11 [DEBUG] cache hit for sample_03
+2025-03-14 08:35:31 [INFO] loaded config
+2025-03-14 08:36:54 [ERROR] failed to open sample_04.fastq.gz
+2025-03-14 08:37:56 [INFO] finished step count
+2025-03-14 08:39:06 [INFO] loaded config
+2025-03-14 08:40:07 [INFO] loaded config
+2025-03-14 08:41:36 [INFO] loaded config
+2025-03-14 08:42:07 [ERROR] failed to open sample_07.fastq.gz
+2025-03-14 08:43:07 [DEBUG] cache hit for sample_08
+2025-03-14 08:44:17 [INFO] finished step qc
+2025-03-14 08:45:19 [DEBUG] using 1 threads
+2025-03-14 08:46:03 [DEBUG] using 2 threads
+2025-03-14 08:46:18 [DEBUG] cache hit for sample_12
+2025-03-14 08:47:15 [ERROR] step align exited with code 1
+2025-03-14 08:47:31 [DEBUG] using 6 threads
+2025-03-14 08:48:41 [INFO] loaded config
+2025-03-14 08:49:33 [INFO] started step qc
+2025-03-14 08:50:06 [WARN] disk usage above 80%
+2025-03-14 08:50:25 [INFO] wrote output for sample_04
+2025-03-14 08:50:27 [INFO] finished step align
+2025-03-14 08:51:31 [INFO] loaded config
+2025-03-14 08:52:20 [INFO] started step qc
+2025-03-14 08:53:50 [INFO] loaded config
+2025-03-14 08:55:11 [INFO] finished step count
+2025-03-14 08:55:44 [INFO] started step count
+2025-03-14 08:56:47 [WARN] disk usage above 80%
+2025-03-14 08:58:16 [INFO] loaded config
+2025-03-14 08:59:45 [INFO] wrote output for sample_07
+2025-03-14 09:00:47 [DEBUG] cache hit for sample_01
+2025-03-14 09:00:56 [INFO] finished step align
+2025-03-14 09:01:33 [INFO] loaded config
+2025-03-14 09:02:11 [INFO] started step trim
+2025-03-14 09:02:51 [DEBUG] cache hit for sample_03
+2025-03-14 09:03:06 [DEBUG] cache hit for sample_04
+2025-03-14 09:04:12 [INFO] wrote output for sample_09
+2025-03-14 09:05:33 [INFO] wrote output for sample_09
+2025-03-14 09:06:19 [INFO] loaded config
+2025-03-14 09:07:33 [ERROR] out of memory in step qc
+2025-03-14 09:08:03 [ERROR] step count exited with code 6
+2025-03-14 09:08:24 [ERROR] out of memory in step align
+2025-03-14 09:08:58 [ERROR] out of memory in step count
+2025-03-14 09:10:08 [INFO] wrote output for sample_06
+2025-03-14 09:11:01 [INFO] finished step trim
+2025-03-14 09:11:07 [INFO] started step align
+2025-03-14 09:11:38 [INFO] finished step qc
+2025-03-14 09:12:57 [DEBUG] cache hit for sample_06
+2025-03-14 09:13:04 [INFO] wrote output for sample_10
+2025-03-14 09:13:17 [INFO] finished step trim
+2025-03-14 09:14:34 [ERROR] out of memory in step align
+2025-03-14 09:15:43 [INFO] finished step qc
+2025-03-14 09:17:05 [WARN] disk usage above 80%
+2025-03-14 09:18:10 [INFO] started step align
+2025-03-14 09:18:12 [INFO] started step count
+2025-03-14 09:19:38 [WARN] low read count in sample_04
+2025-03-14 09:19:45 [DEBUG] using 6 threads
+2025-03-14 09:19:59 [WARN] low read count in sample_01
+2025-03-14 09:20:08 [WARN] disk usage above 80%
+2025-03-14 09:21:16 [DEBUG] using 5 threads
+2025-03-14 09:21:29 [DEBUG] using 6 threads
+2025-03-14 09:21:39 [DEBUG] cache hit for sample_05
+2025-03-14 09:22:47 [INFO] finished step align
+2025-03-14 09:23:15 [INFO] started step qc
+2025-03-14 09:24:32 [DEBUG] using 8 threads
+2025-03-14 09:25:18 [DEBUG] cache hit for sample_05
+2025-03-14 09:26:38 [DEBUG] using 5 threads
+2025-03-14 09:27:20 [ERROR] failed to open sample_06.fastq.gz
+2025-03-14 09:28:46 [WARN] low read count in sample_03
+2025-03-14 09:29:44 [DEBUG] using 8 threads
+2025-03-14 09:29:56 [INFO] loaded config
+2025-03-14 09:30:30 [ERROR] out of memory in step count
+2025-03-14 09:31:24 [ERROR] failed to open sample_05.fastq.gz
+2025-03-14 09:32:24 [ERROR] failed to open sample_09.fastq.gz
+2025-03-14 09:33:06 [INFO] loaded config
+2025-03-14 09:34:04 [INFO] finished step align
+2025-03-14 09:34:47 [DEBUG] using 1 threads
+2025-03-14 09:35:59 [ERROR] out of memory in step trim
+2025-03-14 09:36:45 [INFO] wrote output for sample_04
+2025-03-14 09:37:10 [DEBUG] cache hit for sample_07
+2025-03-14 09:37:57 [INFO] started step count
+2025-03-14 09:38:03 [WARN] low read count in sample_08
+2025-03-14 09:39:12 [ERROR] step count exited with code 6
+2025-03-14 09:40:07 [DEBUG] using 1 threads
+2025-03-14 09:41:35 [WARN] disk usage above 80%
+2025-03-14 09:41:39 [INFO] loaded config
+2025-03-14 09:42:09 [DEBUG] cache hit for sample_03
+2025-03-14 09:42:30 [DEBUG] cache hit for sample_01
+2025-03-14 09:43:21 [DEBUG] cache hit for sample_02
+2025-03-14 09:44:43 [DEBUG] using 6 threads
+2025-03-14 09:45:10 [ERROR] step count exited with code 1
+2025-03-14 09:46:03 [WARN] disk usage above 80%
+2025-03-14 09:46:48 [WARN] disk usage above 80%
+2025-03-14 09:48:16 [INFO] wrote output for sample_09
+2025-03-14 09:48:34 [INFO] started step qc
+2025-03-14 09:49:11 [INFO] wrote output for sample_04
+2025-03-14 09:50:24 [INFO] loaded config
+2025-03-14 09:51:52 [INFO] wrote output for sample_05
+2025-03-14 09:52:42 [INFO] started step qc
+2025-03-14 09:53:01 [INFO] loaded config
+2025-03-14 09:54:08 [INFO] loaded config
+2025-03-14 09:54:52 [INFO] finished step trim
+2025-03-14 09:56:17 [WARN] retrying download (attempt 2)
+2025-03-14 09:56:50 [WARN] low read count in sample_11
+2025-03-14 09:57:31 [ERROR] failed to open sample_02.fastq.gz
+2025-03-14 09:58:32 [ERROR] failed to open sample_06.fastq.gz
+2025-03-14 09:58:42 [INFO] started step count
+2025-03-14 09:58:51 [INFO] wrote output for sample_04
+2025-03-14 09:59:08 [INFO] finished step count
+2025-03-14 09:59:56 [INFO] wrote output for sample_06
+2025-03-14 10:01:26 [INFO] loaded config
+2025-03-14 10:01:57 [INFO] wrote output for sample_01
+2025-03-14 10:02:10 [DEBUG] cache hit for sample_08
+2025-03-14 10:02:55 [INFO] finished step align
+2025-03-14 10:03:54 [WARN] disk usage above 80%
+2025-03-14 10:04:28 [INFO] loaded config
+2025-03-14 10:04:33 [DEBUG] using 2 threads
+2025-03-14 10:05:55 [DEBUG] using 7 threads
+2025-03-14 10:06:36 [ERROR] step align exited with code 1
+2025-03-14 10:07:55 [INFO] wrote output for sample_08
+2025-03-14 10:09:19 [INFO] wrote output for sample_05
+2025-03-14 10:10:03 [ERROR] out of memory in step qc
+2025-03-14 10:11:00 [DEBUG] cache hit for sample_11
+2025-03-14 10:12:10 [INFO] loaded config
+2025-03-14 10:12:27 [INFO] wrote output for sample_07
+2025-03-14 10:13:11 [ERROR] failed to open sample_10.fastq.gz
+2025-03-14 10:13:43 [INFO] finished step qc
+2025-03-14 10:14:58 [ERROR] out of memory in step qc
+2025-03-14 10:15:09 [INFO] started step align
+2025-03-14 10:16:12 [INFO] started step count
+2025-03-14 10:16:37 [INFO] finished step trim
+2025-03-14 10:17:47 [WARN] retrying download (attempt 7)
+2025-03-14 10:18:53 [INFO] finished step qc
+2025-03-14 10:20:22 [INFO] finished step trim
+2025-03-14 10:20:55 [INFO] finished step align
+2025-03-14 10:21:48 [WARN] retrying download (attempt 4)
+2025-03-14 10:22:42 [DEBUG] cache hit for sample_10
+2025-03-14 10:23:30 [ERROR] failed to open sample_12.fastq.gz
+2025-03-14 10:23:55 [INFO] wrote output for sample_07
+2025-03-14 10:24:44 [WARN] disk usage above 80%
+2025-03-14 10:25:16 [INFO] loaded config
+2025-03-14 10:25:27 [DEBUG] using 6 threads
+2025-03-14 10:25:38 [INFO] finished step trim
+2025-03-14 10:25:39 [WARN] disk usage above 80%
+2025-03-14 10:25:42 [WARN] retrying download (attempt 8)
+2025-03-14 10:26:32 [DEBUG] using 1 threads
+2025-03-14 10:28:00 [DEBUG] cache hit for sample_11
+2025-03-14 10:29:11 [INFO] finished step align
+2025-03-14 10:30:11 [INFO] finished step count
+2025-03-14 10:31:03 [DEBUG] using 4 threads
+2025-03-14 10:31:11 [INFO] started step align
+2025-03-14 10:32:04 [ERROR] out of memory in step align
+2025-03-14 10:33:08 [INFO] started step qc
+2025-03-14 10:33:52 [INFO] loaded config
+2025-03-14 10:35:04 [INFO] loaded config
+2025-03-14 10:35:14 [DEBUG] cache hit for sample_08
+2025-03-14 10:35:15 [INFO] finished step count
+2025-03-14 10:36:05 [WARN] retrying download (attempt 5)
+2025-03-14 10:37:12 [INFO] finished step qc
+2025-03-14 10:38:17 [WARN] retrying download (attempt 2)
+2025-03-14 10:39:03 [INFO] started step qc
+2025-03-14 10:40:12 [ERROR] out of memory in step align
+2025-03-14 10:41:37 [DEBUG] using 1 threads
+2025-03-14 10:42:05 [INFO] loaded config
+2025-03-14 10:42:50 [INFO] wrote output for sample_06
+2025-03-14 10:44:11 [WARN] disk usage above 80%
+2025-03-14 10:44:32 [INFO] finished step align
+2025-03-14 10:46:00 [DEBUG] using 6 threads
+2025-03-14 10:46:14 [INFO] wrote output for sample_12
+2025-03-14 10:47:13 [ERROR] failed to open sample_10.fastq.gz
+2025-03-14 10:48:00 [INFO] finished step qc
+2025-03-14 10:49:22 [WARN] retrying download (attempt 8)
+2025-03-14 10:50:38 [INFO] finished step count
+2025-03-14 10:50:47 [ERROR] out of memory in step align
+2025-03-14 10:52:05 [ERROR] out of memory in step trim
+2025-03-14 10:53:25 [ERROR] out of memory in step align
+2025-03-14 10:54:35 [INFO] loaded config
+2025-03-14 10:55:09 [INFO] loaded config
+2025-03-14 10:55:41 [ERROR] step trim exited with code 4
+2025-03-14 10:56:00 [INFO] started step align
+2025-03-14 10:57:29 [ERROR] step trim exited with code 4
+2025-03-14 10:58:40 [ERROR] out of memory in step trim
+2025-03-14 11:00:01 [INFO] finished step trim
+2025-03-14 11:01:29 [ERROR] failed to open sample_05.fastq.gz
+2025-03-14 11:02:29 [ERROR] failed to open sample_11.fastq.gz
+2025-03-14 11:02:45 [INFO] started step trim
+2025-03-14 11:03:02 [WARN] disk usage above 80%
+2025-03-14 11:04:28 [DEBUG] using 7 threads
+2025-03-14 11:05:16 [INFO] started step count
+2025-03-14 11:06:03 [INFO] loaded config
+2025-03-14 11:07:25 [DEBUG] using 7 threads
+2025-03-14 11:08:53 [WARN] retrying download (attempt 6)
+2025-03-14 11:09:44 [INFO] loaded config
+2025-03-14 11:11:12 [INFO] loaded config
+2025-03-14 11:12:39 [INFO] loaded config
+2025-03-14 11:13:45 [ERROR] failed to open sample_04.fastq.gz
+2025-03-14 11:14:23 [ERROR] step count exited with code 3
+2025-03-14 11:14:26 [WARN] disk usage above 80%
+2025-03-14 11:15:17 [WARN] low read count in sample_09
+2025-03-14 11:16:08 [ERROR] failed to open sample_08.fastq.gz
+2025-03-14 11:16:25 [INFO] loaded config
+2025-03-14 11:17:15 [DEBUG] using 6 threads
+2025-03-14 11:18:22 [DEBUG] using 1 threads
+2025-03-14 11:18:39 [ERROR] failed to open sample_11.fastq.gz
+2025-03-14 11:19:56 [INFO] loaded config
+2025-03-14 11:21:07 [WARN] retrying download (attempt 8)
+2025-03-14 11:21:34 [ERROR] out of memory in step qc
+2025-03-14 11:22:00 [INFO] wrote output for sample_05
+2025-03-14 11:22:19 [INFO] loaded config
+2025-03-14 11:22:32 [INFO] loaded config
+2025-03-14 11:23:01 [INFO] wrote output for sample_08
+2025-03-14 11:23:27 [INFO] started step trim
+2025-03-14 11:24:26 [ERROR] out of memory in step align
+2025-03-14 11:25:06 [INFO] started step qc
+2025-03-14 11:25:48 [WARN] disk usage above 80%
+2025-03-14 11:26:11 [INFO] loaded config
+2025-03-14 11:26:15 [ERROR] failed to open sample_03.fastq.gz
+2025-03-14 11:26:59 [INFO] loaded config
+2025-03-14 11:27:28 [INFO] loaded config
+2025-03-14 11:27:30 [INFO] started step trim
+2025-03-14 11:28:36 [DEBUG] using 2 threads
+2025-03-14 11:28:42 [ERROR] out of memory in step count
+2025-03-14 11:29:52 [INFO] wrote output for sample_02
+2025-03-14 11:30:26 [DEBUG] cache hit for sample_08
+2025-03-14 11:31:30 [DEBUG] cache hit for sample_02
+2025-03-14 11:32:49 [INFO] finished step align
+2025-03-14 11:33:46 [DEBUG] cache hit for sample_04
+2025-03-14 11:34:37 [DEBUG] cache hit for sample_03
+2025-03-14 11:34:57 [INFO] loaded config
+2025-03-14 11:35:22 [INFO] finished step qc
+2025-03-14 11:36:29 [ERROR] step count exited with code 1
+2025-03-14 11:37:52 [INFO] loaded config
+2025-03-14 11:39:12 [INFO] finished step qc
+2025-03-14 11:40:17 [INFO] started step align
+2025-03-14 11:41:06 [INFO] started step qc
+2025-03-14 11:42:22 [DEBUG] cache hit for sample_11
+2025-03-14 11:42:39 [WARN] low read count in sample_09
+2025-03-14 11:43:50 [INFO] finished step count
+2025-03-14 11:44:31 [INFO] started step trim
+2025-03-14 11:44:33 [INFO] loaded config
+2025-03-14 11:45:07 [INFO] started step count
+2025-03-14 11:46:28 [INFO] started step qc
+2025-03-14 11:47:10 [INFO] wrote output for sample_01
+2025-03-14 11:48:17 [INFO] loaded config
+2025-03-14 11:48:59 [INFO] wrote output for sample_02
+2025-03-14 11:49:47 [INFO] wrote output for sample_07
+2025-03-14 11:50:25 [INFO] loaded config
+2025-03-14 11:51:50 [INFO] started step align
+2025-03-14 11:52:18 [INFO] started step count
+2025-03-14 11:53:38 [WARN] low read count in sample_10
+2025-03-14 11:53:55 [DEBUG] cache hit for sample_03
+2025-03-14 11:54:53 [INFO] loaded config
+2025-03-14 11:56:12 [INFO] finished step qc
+2025-03-14 11:57:00 [WARN] retrying download (attempt 3)
+2025-03-14 11:58:17 [INFO] finished step align
+2025-03-14 11:59:21 [WARN] disk usage above 80%
+2025-03-14 11:59:48 [WARN] low read count in sample_12
+2025-03-14 12:01:12 [INFO] started step count
+2025-03-14 12:02:33 [WARN] disk usage above 80%
+2025-03-14 12:02:35 [WARN] retrying download (attempt 2)
+2025-03-14 12:03:00 [ERROR] step align exited with code 8
+2025-03-14 12:04:08 [DEBUG] using 3 threads
+2025-03-14 12:04:30 [INFO] finished step count
+2025-03-14 12:04:32 [INFO] finished step align
+2025-03-14 12:05:18 [INFO] finished step trim
+2025-03-14 12:05:23 [INFO] wrote output for sample_02
+2025-03-14 12:06:19 [DEBUG] using 7 threads
+2025-03-14 12:07:34 [DEBUG] using 6 threads
+2025-03-14 12:08:31 [INFO] finished step qc
+2025-03-14 12:09:24 [WARN] disk usage above 80%
+2025-03-14 12:10:31 [DEBUG] cache hit for sample_06
+2025-03-14 12:11:56 [ERROR] failed to open sample_09.fastq.gz
+2025-03-14 12:13:17 [INFO] loaded config
+2025-03-14 12:14:09 [INFO] started step count
+2025-03-14 12:14:20 [INFO] finished step count
+2025-03-14 12:15:11 [ERROR] step align exited with code 4
+2025-03-14 12:16:32 [ERROR] out of memory in step align
+2025-03-14 12:17:49 [WARN] disk usage above 80%
+2025-03-14 12:18:07 [DEBUG] cache hit for sample_04
+2025-03-14 12:18:59 [DEBUG] using 8 threads
+2025-03-14 12:19:34 [INFO] finished step trim
+2025-03-14 12:20:42 [INFO] loaded config
+2025-03-14 12:20:57 [ERROR] failed to open sample_10.fastq.gz
+2025-03-14 12:21:36 [INFO] loaded config
+2025-03-14 12:21:38 [WARN] retrying download (attempt 2)
+2025-03-14 12:22:34 [INFO] loaded config
+2025-03-14 12:23:35 [INFO] loaded config
+2025-03-14 12:24:49 [ERROR] failed to open sample_12.fastq.gz
+2025-03-14 12:25:37 [INFO] finished step count
+2025-03-14 12:26:31 [INFO] finished step count
+2025-03-14 12:27:03 [INFO] loaded config
+2025-03-14 12:27:59 [WARN] low read count in sample_11
+2025-03-14 12:28:30 [DEBUG] cache hit for sample_06
+2025-03-14 12:28:55 [INFO] wrote output for sample_03
+2025-03-14 12:29:01 [ERROR] out of memory in step trim
+2025-03-14 12:30:04 [WARN] low read count in sample_03
+2025-03-14 12:31:34 [INFO] finished step trim
+2025-03-14 12:31:43 [INFO] finished step trim
+2025-03-14 12:32:16 [ERROR] out of memory in step count
+2025-03-14 12:33:09 [DEBUG] using 6 threads
+2025-03-14 12:34:24 [INFO] loaded config
+2025-03-14 12:34:28 [ERROR] out of memory in step qc
+2025-03-14 12:34:54 [INFO] loaded config
+2025-03-14 12:35:45 [DEBUG] using 1 threads
+2025-03-14 12:36:09 [DEBUG] using 8 threads
+2025-03-14 12:36:53 [WARN] low read count in sample_04
+2025-03-14 12:37:24 [ERROR] failed to open sample_09.fastq.gz
+2025-03-14 12:38:52 [INFO] wrote output for sample_06
+2025-03-14 12:39:00 [INFO] finished step trim
+2025-03-14 12:40:27 [WARN] retrying download (attempt 5)
+2025-03-14 12:41:04 [INFO] loaded config
+2025-03-14 12:41:25 [INFO] wrote output for sample_08
+2025-03-14 12:42:46 [DEBUG] using 8 threads
+2025-03-14 12:43:59 [WARN] low read count in sample_01
+2025-03-14 12:45:12 [ERROR] out of memory in step qc
+2025-03-14 12:46:30 [WARN] disk usage above 80%
+2025-03-14 12:46:39 [INFO] finished step trim
+2025-03-14 12:47:47 [INFO] loaded config
+2025-03-14 12:48:11 [ERROR] step trim exited with code 5
+2025-03-14 12:48:28 [WARN] disk usage above 80%
+2025-03-14 12:48:56 [INFO] finished step align
+2025-03-14 12:49:42 [ERROR] out of memory in step count
+2025-03-14 12:50:35 [INFO] started step count
+2025-03-14 12:51:03 [INFO] finished step trim
+2025-03-14 12:52:19 [WARN] low read count in sample_11
+2025-03-14 12:52:44 [INFO] wrote output for sample_12
+2025-03-14 12:52:51 [ERROR] step align exited with code 3
+2025-03-14 12:53:09 [WARN] retrying download (attempt 5)
+2025-03-14 12:53:42 [WARN] low read count in sample_10
+2025-03-14 12:53:59 [WARN] disk usage above 80%
+2025-03-14 12:54:08 [DEBUG] using 2 threads
+2025-03-14 12:55:13 [ERROR] step count exited with code 4
+2025-03-14 12:56:00 [INFO] wrote output for sample_07
+2025-03-14 12:57:19 [INFO] wrote output for sample_03
+2025-03-14 12:58:01 [ERROR] failed to open sample_12.fastq.gz
+2025-03-14 12:59:01 [INFO] started step count
+2025-03-14 12:59:47 [INFO] started step qc
+2025-03-14 13:00:49 [INFO] loaded config
+2025-03-14 13:01:22 [INFO] loaded config
+2025-03-14 13:02:44 [ERROR] failed to open sample_02.fastq.gz
+2025-03-14 13:03:59 [INFO] started step trim
+2025-03-14 13:05:15 [INFO] wrote output for sample_10
+2025-03-14 13:05:42 [ERROR] failed to open sample_08.fastq.gz
+2025-03-14 13:06:08 [DEBUG] using 3 threads
+2025-03-14 13:06:23 [DEBUG] using 2 threads
+2025-03-14 13:06:50 [WARN] retrying download (attempt 5)
+2025-03-14 13:07:21 [WARN] low read count in sample_12
+2025-03-14 13:08:12 [INFO] loaded config
+2025-03-14 13:09:30 [INFO] started step qc
+2025-03-14 13:10:54 [DEBUG] using 7 threads
+2025-03-14 13:11:40 [WARN] low read count in sample_10
+2025-03-14 13:11:51 [INFO] started step align
+2025-03-14 13:12:23 [DEBUG] using 4 threads
+2025-03-14 13:12:44 [INFO] wrote output for sample_06
+2025-03-14 13:14:13 [WARN] disk usage above 80%
+2025-03-14 13:14:41 [INFO] loaded config
+2025-03-14 13:15:15 [ERROR] out of memory in step align

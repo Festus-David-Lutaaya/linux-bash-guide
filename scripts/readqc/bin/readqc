@@ -1,0 +1,60 @@
+#!/usr/bin/env bash
+#
+# readqc - quick quality summary of FASTQ files (plain or gzip-compressed).
+#
+# For each file prints: sample, number of reads, mean read length,
+# percentage of reads containing the adapter sequence, and a status
+# (ok, or low when there are fewer reads than the minimum).
+
+set -euo pipefail
+
+VERSION="1.0.0"
+
+# find the installed or in-repository library and configuration
+here=$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")" && pwd)
+for lib in "$here/../lib/readqc/readqc_common.sh" "$here/../lib/readqc_common.sh"; do
+    # shellcheck source=/dev/null
+    if [[ -f "$lib" ]]; then source "$lib"; break; fi
+done
+declare -F rq_stats > /dev/null || { echo "readqc: cannot find its library" >&2; exit 1; }
+for conf in "$here/../etc/readqc/readqc.conf" "$here/../config/readqc.conf"; do
+    # shellcheck source=/dev/null
+    if [[ -f "$conf" ]]; then source "$conf"; break; fi
+done
+
+min_reads="${READQC_MIN_READS:-2000}"
+adapter="${READQC_ADAPTER:-AGATCGGAAGAGC}"
+
+usage() {
+    cat << USAGE
+Usage: readqc [options] FILE.fastq[.gz] ...
+
+  -m, --min-reads N   flag files with fewer than N reads (default: $min_reads)
+  -a, --adapter SEQ   adapter sequence to look for (default: $adapter)
+  -V, --version       print the version and exit
+  -h, --help          show this help
+
+Settings can also come from the environment: READQC_MIN_READS, READQC_ADAPTER.
+USAGE
+}
+
+while [[ $# -gt 0 ]]; do
+    case "$1" in
+        -m|--min-reads) min_reads="$2"; shift 2 ;;
+        -a|--adapter)   adapter="$2"; shift 2 ;;
+        -V|--version)   echo "readqc $VERSION"; exit 0 ;;
+        -h|--help)      usage; exit 0 ;;
+        --)             shift; break ;;
+        -*)             echo "readqc: unknown option $1" >&2; usage >&2; exit 1 ;;
+        *)              break ;;
+    esac
+done
+
+[[ $# -gt 0 ]] || { usage >&2; exit 1; }
+
+status=0
+printf "sample\treads\tmean_length\tpct_adapter\tstatus\n"
+for f in "$@"; do
+    rq_stats "$f" "$adapter" "$min_reads" || status=1
+done
+exit "$status"

@@ -1,0 +1,42 @@
+# Quality-control workflow with Snakemake. Run from the course workspace (~/course):
+#
+#   snakemake -s scripts/workflows/Snakefile -n           dry run
+#   snakemake -s scripts/workflows/Snakefile --cores 4    run with up to 4 cores
+#
+# On a SLURM cluster (Snakemake 8 or later, with the slurm executor plugin):
+#   snakemake -s scripts/workflows/Snakefile --executor slurm --jobs 50
+
+SAMPLES, = glob_wildcards("data/reads/{sample}.fastq.gz")
+MIN_QUALITY = 28
+
+
+rule all:
+    input:
+        "results/qc_summary.tsv",
+
+
+rule qc:
+    input:
+        "data/reads/{sample}.fastq.gz",
+    output:
+        "results/qc/{sample}.tsv",
+    log:
+        "logs/qc/{sample}.log",
+    threads: 1
+    resources:
+        mem_mb=2000,
+        runtime=20,
+    shell:
+        "scripts/fastq_stats.sh {input} > {output} 2> {log}"
+
+
+rule merge:
+    input:
+        expand("results/qc/{sample}.tsv", sample=SAMPLES),
+    output:
+        "results/qc_summary.tsv",
+    params:
+        min_q=MIN_QUALITY,
+    shell:
+        "OUTDIR=results/qc SUMMARY={output} MIN_MEAN_QUALITY={params.min_q} "
+        "bash scripts/slurm/merge.sbatch"

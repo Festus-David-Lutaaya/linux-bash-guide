@@ -1,0 +1,4 @@
+contact: data.team@example.org
+support@example.com, help@example.net
+not an email: user@
+admin@lab.example.org
